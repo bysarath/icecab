@@ -29,7 +29,6 @@ const Navbar = () => {
             <button
               onClick={toggleTheme}
               className="text-muted-foreground hover:text-foreground transition-colors"
-              style={{ display: "none" }}
               aria-label="Toggle theme"
             >
               {theme === "light" ? <Moon className="w-5 h-5" /> : <Sun className="w-5 h-5" />}
@@ -47,7 +46,6 @@ const Navbar = () => {
             <button
               onClick={toggleTheme}
               className="text-muted-foreground hover:text-foreground transition-colors"
-              style={{ display: "none" }}
               aria-label="Toggle theme"
             >
               {theme === "light" ? <Moon className="w-5 h-5" /> : <Sun className="w-5 h-5" />}
